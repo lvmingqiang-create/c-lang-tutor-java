@@ -1,0 +1,9 @@
+[ {
+  "id" : "52189351-e2cc-44ba-b457-8aa96fe85681",
+  "topic" : "loops",
+  "userCode" : "abcde\nint main()\n{\n printf(\"hello\");\nreturn 0;\n}\n",
+  "error" : "The code starts with an unrecognized token 'abcde', which is not valid in C and causes a syntax error.",
+  "correction" : "#include <stdio.h>\n\nint main() {\n    int n;\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n    for (int i = 1; i <= n; i++) {\n        printf(\"%d\\n\", i);\n    }\n    return 0;\n}",
+  "timestamp" : "2026-06-21T11:09:03.605+00:00",
+  "reviewed" : false
+} ]
